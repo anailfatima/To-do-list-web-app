@@ -1,0 +1,302 @@
+*{
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+#name{
+    font-size: 30px;
+    margin-bottom: 0px;
+}
+
+#text{
+    margin-top: 0px;
+    font-size: 20px;
+    color: rgb(106, 106, 106);
+}
+#taskButtonsParent{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 130px 130px;
+    column-gap: 10px;
+    row-gap: 10px;
+    position: relative;
+}
+
+#todayButton,#scheduledButton,#allButton,#overdueButton{
+    position: relative;
+    border-radius:10px ;
+    padding-left: 10px;
+    display: flex;             
+    justify-content: flex-start; 
+    cursor: pointer; 
+    border: none;
+}
+
+#todayButtonText,#scheduledButtonText,#allButtonText,#overdueButtonText{
+position: absolute;
+bottom: 18%;
+font-size: 25px;
+}
+
+#todayButtonText{
+    left: 43%;
+}
+
+#scheduledButtonText{
+left: 38%;
+}
+#allButtonText{
+left: 48%;
+}
+
+#overdueButtonText{
+left:38% ;
+}
+#todayButton{
+    background-color: paleturquoise;
+}
+
+#scheduledButton{
+    background-color: rgba(255, 255, 0, 0.631);
+}
+
+#allButton{
+    background-color: rgba(0, 0, 255, 0.375);
+}
+    
+    
+#overdueButton{
+    background-color: rgb(255, 192, 240);
+}
+
+#TodaysTask{
+margin-top: 40px;
+font-weight: bold;
+font-size: 30px;
+}
+
+.noTaskToday{
+    text-align: center;
+    font-weight: lighter;
+}
+
+
+.todayTaskDiv{
+    margin: 10px;
+    position: relative;
+    padding-left: 70px;
+    border-radius: 50px;
+    background-color: rgba(191, 201, 241, 0.526);
+    padding-bottom: 10px;
+    padding-top: 10px;
+    
+}
+
+/* understand the css of checkbox  */
+.checkBox {
+    box-sizing: border-box;
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+
+    width: 35px;
+    height: 35px;
+
+    border: 4px solid black;
+    border-radius: 50%;       /* round */
+    background: white;
+    cursor: pointer;
+    position: absolute;
+    left: 10px;
+    top: 30px;
+}
+
+.checkBox:checked {
+background-color: RGB(0, 120, 215);
+border: 2px solid black;
+}
+
+.checkBox:checked::after {
+    content: "";
+    position: absolute;
+    top: 4px;
+    left: 11px;
+    width: 6px;
+    height: 15px;
+    border: solid white;
+    border-width: 0 4px 4px 0;
+    transform: rotate(45deg);
+}
+
+
+#timeNday{
+    margin-bottom: 0px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+#calendarIcon,#timeIcon{
+    display: inline-block;
+    height: 13px;
+    width: 13px;
+    margin-right:3px;
+    stroke:rgba(121, 120, 120, 0.816) ;
+}
+
+
+#taskName{
+    font-weight: bold;
+    text-transform: uppercase;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    
+}
+
+#TaskDetails{
+    margin-top: 0px;
+    font-size: 13px;
+    
+}
+
+
+#calendarText,#time{
+display: inline;
+font-size: 11px;
+color: rgba(121, 120, 120, 0.816);
+margin-right: 5px;
+}
+
+
+#AddTasksButton{
+position: fixed;
+right: 30px;
+bottom: 50px;
+height: 50px;
+width: 50px;
+font-size: 30px;
+border-radius: 50px;
+font-weight: normal;
+color: aliceblue;
+background-color: rgb(42, 107, 212);
+border: none;
+padding-bottom: 6px;
+cursor: pointer;
+}
+
+#todayIconParent,#scheduleIconParent,#allIconParent,#overdueIconParent{
+    margin-top: 10px;
+    border-radius: 50px;
+    display: inline-block;
+    height: 60px;
+    width: 60px;
+    position: relative;
+    background-color: white;
+}
+
+#todayIcon{
+    position: absolute;
+    left: 25%;
+    bottom: 22%;
+    height: 35px;
+    width: 30px;
+    fill: paleturquoise;
+
+}
+
+#scheduleIcon{
+    position: absolute;
+    left: 20%;
+    bottom: 22%;
+    height: 40px;
+    width: 38px;
+    fill:rgb(255, 242, 0);
+
+}
+
+#allIcon{
+    border-radius:50px;
+    padding: 3px;
+    background-color:rgba(0, 0, 255, 0.375) ;
+    position: absolute;
+    left: 23%;
+    bottom: 23%;
+    height: 25px;
+    width: 25px;
+    stroke: white;
+}
+
+#overdueIcon{
+    border: 3px solid rgb(255, 192, 240);
+    border-radius: 50px;
+    position: absolute;
+    left: 15%;
+    bottom: 15%;
+    height: 35px;
+    width: 35px;
+    stroke:rgb(255, 192, 240);
+}
+
+.threeDotsIcon{
+    height: 20px;
+    width: 20px;
+    border-radius: 50%;
+    padding: 8px;
+    position: absolute;
+    right:10px;
+    bottom: 30%;
+    background-color: white;
+
+}
+
+/* .threeDotsButton{
+position: absolute;
+right: 5px;
+border-radius: 50%;
+background-color: white;
+height: 50px;
+width: 50px;
+cursor: pointer;
+border: 3px solid rgb(16, 1, 1);
+
+}
+.threeDotsIcon{
+    height: 20px;
+    width: 20px;
+    padding: 8px;
+    position: absolute;
+    left: 2px;
+    top: 2px;
+    bottom: 30%;
+} 
+
+.dropdown{
+display: none;
+position: relative;
+right: 70px;
+top: 50px;
+border: 2px solid white;
+width: fit-content;
+}
+
+.deleteButton,.editButton,.completedButton{
+width: 100px;
+height: 40px;
+background-color: blue;
+border: 2px solid white;
+color: aliceblue;
+cursor: pointer;
+
+}
+ */
+
+.completedBadge{
+background-color: rgba(237, 138, 204, 0.605);
+height: 20px;
+width: 130px;
+position: absolute;
+border: 2px solid rgb(255, 0, 149);
+right: 20px;
+top: 15px;
+border-radius: 50px;
+font-size: 13px;
+text-align: center;
+}

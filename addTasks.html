@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Tasks Page</title>
+    <link rel="stylesheet" href="addTasks.css">
+</head>
+<body>
+    <div id="addTasksParent">
+    <form id="addTasksForm">
+        <h3>Category</h3>
+        <input type="text "placeholder="Enter task category name here" id="categoryNameInput" required>
+
+        <h3>Name</h3>
+        <input type="text" placeholder="Enter task name here" id="taskNameInput" required>
+
+        <h3>Date </h3>
+        <input type="date" placeholder="Enter Task Date here"  id="taskDateInput" required>
+
+        <h3>Time</h3>
+        <input type="time" placeholder="Enter task time here"  id="taskTimeInput" required>
+
+        <h3>Detail</h3>
+        <textarea rows="4" cols="50" maxlength="200"  id="taskDetailInput" required></textarea>
+        <br><br>
+
+        <button type="submit" id="submitTaskButton" >Create Task</button>
+
+    </form>
+    <script src="addTasks.js" ></script>
+    </div>
+
+    
+</body>
+</html>

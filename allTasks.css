@@ -1,0 +1,48 @@
+*{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+}
+#allTasksContainer{
+height: 100%;
+width: 100%;
+border: 5px double rgb(44, 42, 165);
+padding: 20px;
+}
+
+#containerHeading{
+    color:rgb(44, 42, 165);
+    font-size: 50px;
+    margin-bottom: 0px;
+    margin-top: 0px;
+    text-align: center;
+    text-transform: uppercase;
+    text-decoration:underline;
+}
+
+.category-block{
+    text-align: center;
+    border-radius: 30px;
+    width: 100%;
+    height: 100px;
+    background-color: yellow;
+    padding-left: 10px;
+    padding-top: 0px;
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    cursor: pointer;
+}
+
+.category-heading{
+    font-size: 30px;
+    text-transform: capitalize;
+    color: black;
+}
+#allTasksText{
+    font-size: 30px;
+}

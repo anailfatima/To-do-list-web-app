@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>To-Do List App</title>
+  <link rel="stylesheet" href="login.css">
+</head>
+<body>
+  <div id="main">
+    <div id="loginParent">
+      <div id="loginCard">
+      <h2>Login now</h2>
+      <p>Hi,Welcome back!</p>
+
+    <button id="googleParent">
+      <img src="GoogleLogo.png" alt="Unavailable" height="20" width="20" id="googleLogo">
+      <a href="loginWithGoogle.html" class="googleLoginButton">
+        Login With Google
+      </a>
+    </button>
+    <p style="text-align: center;font-size:22px;font-weight: bold;">OR</p>
+      <p class="emailLoginButton">Login with Email</p>
+    
+  <form id="loginForm">
+    <h3 id="email">Email</h3>
+      <input type="email" placeholder="Enter your email id" id="emailInput">
+    <h3 id="pw">Password</h3>
+      <input type="password" placeholder="Enter your password" id="pwInput">
+      <br><br>
+      
+    <div id="RememberMeParent">
+      <input type="checkbox" name="yes" id="remember">Remember Me
+      <a href="ForgotPw.html" id="ForgotPassword">Forgot Password?</a>
+      <br><br>
+    </div>
+      
+      <button type="submit" id="mainLogin" >Login</button>
+    </form> 
+
+    <div id="SignUp">
+      <p>Not registered yet?Create an account <a href="Signup.html">SignUp</a></p>
+    </div>
+    </div>
+    </div>
+
+    <div id="image">
+      <img src="image.png" alt="Unavailable" height="790" width="750">
+    </div>
+
+    <script src="Login.js"></script>
+  </div>
+</body>
+</html>

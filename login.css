@@ -1,0 +1,94 @@
+
+#main{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+#googleParent,#emailInput,#pwInput{
+    height: 35px;
+    width: 400px;
+    border-radius: 3px;
+    background-color: rgb(237, 150, 179);
+    border: none;
+
+}
+
+#googleParent{
+position: relative;
+}
+
+#emailInput,#pwInput{
+    padding-left:10px ;
+}
+#loginParent{
+background-color: rgba(251, 223, 228, 0.78);
+display: flex;
+flex-direction: row;
+align-items: center;
+justify-content: center;
+}
+
+
+#loginCard{
+background-color: #9c106b2b;
+height: fit-content;
+width: 430px;
+border: 5px double white;
+padding-left: 20px;
+font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+padding-bottom: 70px;
+}
+
+
+.googleLoginButton{
+position: absolute;
+right: 25%;
+left: 35%;
+bottom: 10px;
+text-decoration: none;
+color: white;
+}
+.emailLoginButton{
+    text-align: center;
+    text-transform: uppercase;
+    font-size: 22px;
+    border: 2px solid rgb(237, 150, 179);
+    width: 400px;
+    border-radius: 6px;
+    background-color: white;
+    color: rgb(237, 150, 179);
+}
+#googleLogo{
+    position: absolute;
+    left:34%;
+    bottom:9px 
+}
+
+#RememberMeParent{
+    height: 35px;
+    width: 408px;
+    position: relative;
+}
+
+/* #remember{
+    border: 2px solid black; needs working why the checkbox is not moving just the text is moving
+} */
+
+#ForgotPassword{
+    position: absolute;
+    right: 0;
+}
+
+#mainLogin{
+    height: 35px;
+    width: 411px;
+    border: none;
+    border-radius: 3px;
+    background-color: rgba(38, 0, 251, 0.885);
+    color: white;
+    text-decoration: none;
+}
+
+#SignUp{
+    position: relative;
+    left: 20px;
+}
